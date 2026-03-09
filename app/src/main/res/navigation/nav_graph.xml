@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.colorapp.MainFragment"
+        android:label="MainFragment" />
+
+    <fragment
+        android:id="@+id/addColorFragment"
+        android:name="com.example.colorapp.AddColorFragment"
+        android:label="AddColorFragment" />
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.example.colorapp.DetailsFragment"
+        android:label="DetailsFragment" />
+
+</navigation>
